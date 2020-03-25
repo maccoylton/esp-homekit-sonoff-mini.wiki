@@ -4,7 +4,7 @@ Welcome to the esp-homekit-sonoff-mini wiki!
 
 This accessory firmware uses an over the air mechanism (OTA) to download and install pre-compiled firmware directly to your device from GitHb
 
-The OTA mechanism was created by HomeACessoryKid, I’ve included some quick start instructions below, but if you want to know how it works and see the source code it can be found here:- https://github.com/HomeACcessoryKid/ota
+The OTA mechanism was created by @HomeACessoryKid, I’ve included some quick start instructions below, but if you want to know how it works and see the source code it can be found here:- https://github.com/HomeACcessoryKid/life-cycle-manager
 
 # Installing pre-built firmware OTA
 
@@ -17,8 +17,9 @@ The simplest way to get up and running involves two stages:-
 ## Stage 1 - installing OTA firmware to your device
 
 To install the OTA firmware we need to download three pre-build files as follows:- 
-* otaboot.bin file from here:- https://github.com/HomeACcessoryKid/ota/releases/
-* blank_config.bin and rboot.bin from here:- https://github.com/SuperHouse/esp-open-rtos/tree/master/bootloader/firmware_prebuilt
+* otaboot.bin file from here:- https://github.com/HomeACcessoryKid/life-cycle-manager/releases/
+* blank_config.bin  from here:- https://github.com/SuperHouse/esp-open-rtos/tree/master/bootloader/firmware_prebuilt
+* rboot.bin from here:- https://github.com/HomeACcessoryKid/rboot4lcm/releases
 
 You then need to erase and flash these there file to your device as follows, I assume here you have esptool.py installed and know how to put you device into flash mode:-
 

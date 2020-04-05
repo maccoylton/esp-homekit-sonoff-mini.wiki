@@ -16,16 +16,14 @@ The simplest way to get up and running involves two stages:-
 
 ## Stage 1 - installing OTA firmware to your device
 
-To install the OTA firmware we need to download three pre-build files as follows:- 
-* otaboot.bin file from here:- https://github.com/HomeACcessoryKid/life-cycle-manager/releases/
-* blank_config.bin  from here:- https://github.com/SuperHouse/esp-open-rtos/tree/master/bootloader/firmware_prebuilt
-* rboot.bin from here:- https://github.com/HomeACcessoryKid/rboot4lcm/releases
+To install the OTA firmware we need to download bootloader from the latest release:-
+* bootloader.bin from here:- https://github.com/maccoylton/esp-homekit-sonoff-min/releases
 
 You then need to erase and flash these there file to your device as follows, I assume here you have esptool.py installed and know how to put you device into flash mode:-
 
 * esptool.py -p /dev/cu.usbserial erase_flash 
 
-* esptool.py -p /dev/cu.usbserial --baud 230400 write_flash -fs 8m -fm dout -ff 40m 0x2000 otaboot.bin 0x0 rboot.bin 0x1000 blank_config.bin
+* esptool.py -p /dev/cu.usbserial --baud 230400 write_flash -fs 8m -fm dout -ff 40m 0x0 bootloaer.bin
 
 
 ## Stage 2 - connecting the device to your WiFi and telling it to flash the accessory firmware from GitHub

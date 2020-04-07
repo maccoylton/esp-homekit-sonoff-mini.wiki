@@ -34,6 +34,7 @@ When your device restarts, it will be operating as a Wifi access point, connect 
 * enter your WiFi password
 * enter the GitHub directory - maccoylton/esp-homekit-sonoff-mini
 * enter filename - main.bin.
+* LED GPIO should be set to 13
 * click the join button
 
 The device will now re-boot, connect to your Wifi network, download and flash the main.bin file from the latest release from the repository github.com/maccoylton/esp-homekit-sonoff-mini. Once this is completed the device will reboot again and be ready to be paired like any standard HomeKit Accessory.

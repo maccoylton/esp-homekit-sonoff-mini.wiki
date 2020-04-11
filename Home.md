@@ -17,7 +17,7 @@ The simplest way to get up and running involves two stages:-
 ## Stage 1 - installing OTA firmware to your device
 
 To install the OTA firmware we need to download bootloader from the latest release:-
-* bootloader.bin from here:- https://github.com/maccoylton/esp-homekit-sonoff-min/releases
+* bootloader.bin from here:- https://github.com/maccoylton/esp-homekit-sonoff-mini/releases
 
 You then need to erase and flash these there file to your device as follows, I assume here you have esptool.py installed and know how to put you device into flash mode:-
 

@@ -44,3 +44,5 @@ The device will now re-boot, connect to your Wifi network, download and flash th
 # Updating pre-built firmware OTA
 
 To update your accessory firmware to the latest release, in the accessory you will see a firmware update switch, set this to on and the latest version of the firmware will be automatically downloaded and flashed. The accessory will reboot once the flash has completed, if no updated flash is available, it will revert back to the current version already installed.
+
+# Code for pairing is 111-11-111
